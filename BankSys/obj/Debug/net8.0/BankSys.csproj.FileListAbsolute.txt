@@ -1,0 +1,14 @@
+C:\Users\User\OneDrive\Documentos\codeacademy\BankSystem\BankSys\bin\Debug\net8.0\BankSys.exe
+C:\Users\User\OneDrive\Documentos\codeacademy\BankSystem\BankSys\bin\Debug\net8.0\BankSys.deps.json
+C:\Users\User\OneDrive\Documentos\codeacademy\BankSystem\BankSys\bin\Debug\net8.0\BankSys.runtimeconfig.json
+C:\Users\User\OneDrive\Documentos\codeacademy\BankSystem\BankSys\bin\Debug\net8.0\BankSys.dll
+C:\Users\User\OneDrive\Documentos\codeacademy\BankSystem\BankSys\bin\Debug\net8.0\BankSys.pdb
+C:\Users\User\OneDrive\Documentos\codeacademy\BankSystem\BankSys\obj\Debug\net8.0\BankSys.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\OneDrive\Documentos\codeacademy\BankSystem\BankSys\obj\Debug\net8.0\BankSys.AssemblyInfoInputs.cache
+C:\Users\User\OneDrive\Documentos\codeacademy\BankSystem\BankSys\obj\Debug\net8.0\BankSys.AssemblyInfo.cs
+C:\Users\User\OneDrive\Documentos\codeacademy\BankSystem\BankSys\obj\Debug\net8.0\BankSys.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive\Documentos\codeacademy\BankSystem\BankSys\obj\Debug\net8.0\BankSys.dll
+C:\Users\User\OneDrive\Documentos\codeacademy\BankSystem\BankSys\obj\Debug\net8.0\refint\BankSys.dll
+C:\Users\User\OneDrive\Documentos\codeacademy\BankSystem\BankSys\obj\Debug\net8.0\BankSys.pdb
+C:\Users\User\OneDrive\Documentos\codeacademy\BankSystem\BankSys\obj\Debug\net8.0\BankSys.genruntimeconfig.cache
+C:\Users\User\OneDrive\Documentos\codeacademy\BankSystem\BankSys\obj\Debug\net8.0\ref\BankSys.dll
